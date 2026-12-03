@@ -1,0 +1,2 @@
+- `--no-package`: Creates a simple Python project without a package structure.
+- `--no-readme`: Creates a project without generating a README file.
