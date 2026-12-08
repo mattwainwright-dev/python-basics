@@ -8,8 +8,6 @@ total = r + g + b
 print(total)
 if total > 600:
     print("light")
-if total > 600:
-    print("light")
     print("Use dark text on this color.")
 elif total > 300:
     print("medium")
