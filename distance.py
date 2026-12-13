@@ -55,3 +55,13 @@ def first_within(target, color_dict, limit):
 
 print(first_within(colors["teal"], colors, 200))
 print(first_within((128, 128, 128), colors, 100))
+
+def distances_from(target, color_dict):
+    """Return the distances from the target to every color."""
+    distances = []
+    for name, color in color_dict.items():
+        distances.append(distance_3d(target, color))
+    return distances
+
+print(distances_from(colors["blue"], colors))
+print(within(colors["blue"], colors, 250))
